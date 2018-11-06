@@ -1,0 +1,1 @@
+Vitals reads sensor data from the /sys directory. If sensor data exists, it will show it. A handful of motherboards do not provide metrics for voltage and/or fan. In this case, Vitals will not display data. Personally I have a Dell XPS 13 and cannot track data for these sensors.
