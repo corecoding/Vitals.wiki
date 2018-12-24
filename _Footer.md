@@ -1,2 +1,1 @@
-Vitals
-~Core Coding
+Vitals by Core Coding
