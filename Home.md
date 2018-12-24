@@ -1,1 +1,1 @@
-Welcome to the Vitals wiki!
+Welcome to the Vitals wiki! This wiki has solutions for common problems. Please see the Pages section on the right.
