@@ -1,0 +1,1 @@
+To add sensors to the panel, simply expand the sensor section (such as Temperature, Storage, etc) and then click on the individual sensor that you want in the panel. Click it again to remove it from the panel.
