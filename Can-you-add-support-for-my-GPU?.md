@@ -1,0 +1,1 @@
+If sensor information is not available in /proc and /sys, the answer is unfortunately no. Vitals uses asynchronous file reads to help prevent your system from lagging. Shelling to command line to run a utility is not an avenue I want to take Vitals.
