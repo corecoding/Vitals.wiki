@@ -1,4 +1,4 @@
-### 1) Install these packages
+### Install these packages
 
 #### Ubuntu
 
@@ -7,3 +7,7 @@
 #### Fedora
 
     yum install libgtop2-devel lm_sensors
+
+#### Arch/Manjaro
+
+    sudo pacman -Syu libgtop lm_sensors gnome-icon-theme-symbolic
