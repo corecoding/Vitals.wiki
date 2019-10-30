@@ -1,1 +1,6 @@
-Welcome to the Vitals wiki! This wiki has solutions for common problems. Please see the Pages section on the right.
+Before submitting bug reports or feature requests, please save us both time and read the following pages:
+
+* [Can't add sensors to panel](https://github.com/corecoding/Vitals/wiki/Can't-add-sensors-to-panel)
+* [Missing voltage or fan data](https://github.com/corecoding/Vitals/wiki/Missing-voltage-or-fan-data)
+* [Storage has no items](https://github.com/corecoding/Vitals/wiki/Storage-has-no-items)
+* [Can you add support for my GPU?](https://github.com/corecoding/Vitals/wiki/Can-you-add-support-for-my-GPU%3F)
