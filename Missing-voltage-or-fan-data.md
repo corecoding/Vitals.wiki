@@ -1,1 +1,3 @@
-Vitals reads sensor data from the /sys directory. If sensor data exists, it will show it. A handful of motherboards do not provide metrics for voltage and/or fan. In this case, Vitals will not display data. Personally I have a Dell XPS 13 and cannot track data for these sensors.
+Vitals reads sensor data from the /sys directory. If sensor data exists, it will show it. A handful of motherboards do not provide metrics for voltage and/or fan. In this case, Vitals will not display data. Personally I have a Dell XPS 13 and cannot track voltage data.
+
+Some laptop fans run at 0 RPM until your CPU heats up, in which case you can also turn off the option "Hide Zero Values", then log out and back in to Gnome Shell.
