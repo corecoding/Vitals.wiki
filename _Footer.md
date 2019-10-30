@@ -1,1 +1,1 @@
-Couldn't find your answer after viewing all FAQ entries? Feel free to create a [new issue](https://github.com/corecoding/Vitals/issues/new/choose).
+Couldn't find your answer after viewing all Wiki entries? Feel free to create a [new issue](https://github.com/corecoding/Vitals/issues/new/choose).
