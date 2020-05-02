@@ -13,3 +13,5 @@
     sudo pacman -Syu libgtop lm_sensors gnome-icon-theme-symbolic
 
 ### Log out of your Gnome session, and log back in
+
+Optionally, you can reboot your computer.
