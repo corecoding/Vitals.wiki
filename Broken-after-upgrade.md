@@ -13,6 +13,5 @@ This started happening in Gnome 3.36. There are numerous other extensions with t
 > That is, live updates change the code on disk, but users were unknowingly running the old version until logging out.
 
 > The recommendation for users is to not update extensions via the website, but instead rely on a different 3.36 change: Built-in extension updates in gnome-shell (which are downloaded and prepared at runtime, but only applied on the next login).
-`
 
-Unfortunately, there is nothing I can do to prevent this.
+Unfortunately, there is nothing I can do to prevent this. 
