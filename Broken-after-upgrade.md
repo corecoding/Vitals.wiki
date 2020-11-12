@@ -4,7 +4,7 @@ This started happening in Gnome 3.36. There are numerous other extensions with t
 
     `Yes, that's because of a gnome-shell change in 3.36:
 
-https://gitlab.gnome.org/GNOME/gnome-shell/-/merge_requests/1248
+    https://gitlab.gnome.org/GNOME/gnome-shell/-/merge_requests/1248
 
 Note that updates only *seemed* to work in previous versions. Quoting
 from the relevant commit message:
