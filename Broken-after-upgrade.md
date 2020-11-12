@@ -2,7 +2,7 @@ Some users report that upon upgrading to the latest version, Vitals stops workin
 
 This started happening in Gnome 3.36. There are numerous other extensions with the same behavior. Vitals discussion is in issue #165. Perplexed, I reached out to Gnome and was given this statement:
 
-`Yes, that's because of a gnome-shell change in 3.36:
+    `Yes, that's because of a gnome-shell change in 3.36:
 
 https://gitlab.gnome.org/GNOME/gnome-shell/-/merge_requests/1248
 
