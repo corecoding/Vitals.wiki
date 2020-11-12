@@ -8,7 +8,7 @@ This started happening in Gnome 3.36. There are numerous other extensions with t
 
 > Note that updates only *seemed* to work in previous versions. Quoting from the relevant commit message:
 
-> Spidermonkey caches imports, which means that uninstalling an old extension version and installing a new one doesn't work as expected: If the previous version was loaded, then its code will be imported instead.
+>> Spidermonkey caches imports, which means that uninstalling an old extension version and installing a new one doesn't work as expected: If the previous version was loaded, then its code will be imported instead.
 
 > That is, live updates change the code on disk, but users were unknowingly running the old version until logging out.
 
