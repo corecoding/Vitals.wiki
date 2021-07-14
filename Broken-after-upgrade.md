@@ -1,6 +1,8 @@
-Some users report that upon upgrading to the latest version, Vitals stops working. The fix is to press Alt-F2, type **r** then press Enter. If you are running Wayland, you will have to log out and log back in.
+Some users report that upon upgrading to the latest version, Vitals stops working. Looking at ```/var/log/syslog``` (or if your system uses systemd, use the command ```sudo journalctl /usr/bin/gnome-shell -f``` You will see "Error: A different version was loaded previously. You need to log out for changes to take effect."
 
-Looking at /var/log/syslog (or if your system uses systemd, using the command ```sudo journalctl /usr/bin/gnome-shell -f``` You will likely see "Error: A different version was loaded previously. You need to log out for changes to take effect."
+This is caused by users who update extensions via the extensions.gnome.org website. Gnome prefers that you let extension updates happen automatically via the gnome-shell itself. This way, the new version is updated automatically on your next session. For users not running Wayland, you can press Alt-F2, type **r** then press Enter. If you are running Wayland, you will have to log out and log back in.
+
+### History
 
 This started happening in Gnome 3.36. There are numerous other extensions with the same behavior. Vitals discussion is in issue [#165](https://github.com/corecoding/Vitals/issues/165). Perplexed, I reached out to Gnome and was given this statement:
 
