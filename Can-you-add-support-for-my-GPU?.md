@@ -1,1 +1,1 @@
-If sensor information is not available in /proc or /sys, the answer is unfortunately no. Vitals uses asynchronous file reading to help prevent your system from lagging on every refresh. Executing a command line utility is not something I want Vitals to do.
+If sensor information is not available in /proc or /sys, the answer is unfortunately no. Vitals uses asynchronous file reading to help prevent your system from lagging on every refresh. Executing a command line utility would cause unresponsiveness and is not something I want Vitals to inherit.
