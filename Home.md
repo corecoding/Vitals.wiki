@@ -7,3 +7,4 @@ Before submitting bug reports or feature requests, please save us both time and 
 * [Can you add support for my GPU?](https://github.com/corecoding/Vitals/wiki/Can-you-add-support-for-my-GPU%3F)
 * [Battery capacity stays at a fixed number](https://github.com/corecoding/Vitals/wiki/Battery-capacity-stays-at-a-fixed-number)
 * [Sensor shows "..." in menu bar](https://github.com/corecoding/Vitals/wiki/Sensor-shows-%22...%22-in-menu-bar)
+* [System periodically freezes](https://github.com/corecoding/Vitals/wiki/System-periodically-freezes)
