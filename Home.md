@@ -8,4 +8,4 @@ Before submitting bug reports or feature requests, please save us both time and 
 * [Battery capacity stays at a fixed number](https://github.com/corecoding/Vitals/wiki/Battery-capacity-stays-at-a-fixed-number)
 * [Sensor shows "..." in menu bar](https://github.com/corecoding/Vitals/wiki/Sensor-shows-%22...%22-in-menu-bar)
 * [System periodically freezes](https://github.com/corecoding/Vitals/wiki/System-periodically-freezes)
-* [Test](https://github.com/corecoding/Vitals/wiki/Storage-read-write-rate-total-aren't-showing)
+* [Storage read write rate total aren't showing](https://github.com/corecoding/Vitals/wiki/Storage-read-write-rate-total-aren't-showing)
