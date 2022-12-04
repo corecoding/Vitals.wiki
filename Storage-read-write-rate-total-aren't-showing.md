@@ -1,0 +1,1 @@
+The entries in /proc/mounts must match the entries in /proc/diskstats. This is the only way I know to match the devices to get read/write rates.
