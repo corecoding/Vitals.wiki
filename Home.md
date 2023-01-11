@@ -9,3 +9,4 @@ Before submitting bug reports or feature requests, please save us both time and 
 * [Sensor shows "..." in menu bar](https://github.com/corecoding/Vitals/wiki/Sensor-shows-%22...%22-in-menu-bar)
 * [System periodically freezes](https://github.com/corecoding/Vitals/wiki/System-periodically-freezes)
 * [Storage read|write rate|total aren't showing](https://github.com/corecoding/Vitals/wiki/Storage-read%7Cwrite-rate%7Ctotal-aren't-showing)
+* [Battery Time Left formula](https://github.com/corecoding/Vitals/wiki/Battery-Time-Left-formula)
