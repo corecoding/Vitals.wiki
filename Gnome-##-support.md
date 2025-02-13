@@ -1,0 +1,1 @@
+Please do not submit bug/feature requests for new versions of Gnome until it hits its release candidate window. A lot of early Gnome releases break extensions. These are known as false positive bugs.
