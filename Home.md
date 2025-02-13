@@ -10,3 +10,4 @@ Before submitting bug reports or feature requests, please save us both time and 
 * [System periodically freezes](https://github.com/corecoding/Vitals/wiki/System-periodically-freezes)
 * [Storage read|write rate|total aren't showing](https://github.com/corecoding/Vitals/wiki/Storage-read%7Cwrite-rate%7Ctotal-aren't-showing)
 * [Battery Time Left formula](https://github.com/corecoding/Vitals/wiki/Battery-Time-Left-formula)
+* [Gnome ## support](https://github.com/corecoding/Vitals/wiki/Gnome-%23%23-support)
