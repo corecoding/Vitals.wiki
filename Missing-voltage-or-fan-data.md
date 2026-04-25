@@ -24,8 +24,8 @@ Once installed, run `sudo sensors-detect` and answer "YES" to all prompts. This 
 
 For many modern motherboards (like X870E series), you may need to manually load specific kernel modules to expose voltage and fan data to the system:
 
-* ASUS & ASRock: These often use the NCT6687 chip. Try loading the driver with sudo modprobe nct6687.
-* Gigabyte: These often require the WMI driver. Try loading it with sudo modprobe gigabyte-wmi.
+* ASUS & ASRock: These often use the NCT6687 chip. Try loading the driver with `sudo modprobe nct6687`.
+* Gigabyte: These often require the WMI driver. Try loading it with `sudo modprobe gigabyte-wmi`.
 
 To make these changes permanent, add the module name to a new row/line in /etc/modules.
 
