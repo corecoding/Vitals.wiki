@@ -10,12 +10,12 @@ Most distributions have a command called `sensors` which will output the same in
 # new 
 
 Vitals reads sensor data from the /sys directory. If sensor data exists, it will show it. A handful of motherboards do not provide voltage and/or fan metrics out of the box. In these cases, you will need to install extra kernel modules.
-To see if your hardware is supported, you must have lm-sensors installed.
+To see if your hardware is supported, you must have `lm-sensors` installed:
 
 * Ubuntu/Debian: `sudo apt install lm-sensors`
 * Fedora/Arch: `sudo dnf install lm_sensors`
 
-Once installed, run sudo sensors-detect and answer "YES" to all prompts. This will attempt to identify your specific sensor chips. If new hardware is detected, log out of GNOME and back in for Vitals to see the changes.
+Once installed, run `sudo sensors-detect` and answer "YES" to all prompts. This will attempt to identify your specific sensor chips. If new hardware is detected, log out of GNOME and back in for Vitals to see the changes.
 
 # Motherboard Specifics
 
