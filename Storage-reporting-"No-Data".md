@@ -8,6 +8,8 @@
 
     sudo dnf install libgtop2-devel lm_sensors
 
+    Please note that in Fedora Silverblue 43, changing the storage path in preferences to /sysroot may be required.
+
 #### Arch/Manjaro
 
     sudo pacman -Syu libgtop lm_sensors gnome-icon-theme-symbolic gnome-icon-theme git
