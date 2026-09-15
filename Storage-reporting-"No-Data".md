@@ -8,7 +8,7 @@
 
     sudo dnf install libgtop2-devel lm_sensors
 
-    Please note that in Fedora Silverblue 43, changing the storage path in preferences to /sysroot may be required.
+  Please note that in Fedora Silverblue 43, changing the storage path in preferences to /sysroot may be required.
 
 #### Arch/Manjaro
 
